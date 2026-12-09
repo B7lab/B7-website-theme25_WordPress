@@ -1,24 +1,53 @@
+/*
+ * Lato (lokale Kopie, SIL Open Font License – siehe libs/fonts/Lato/OFL.txt)
+ * WOFF2 zuerst, TTF als Fallback. Lato Medium gibt es bei Google Fonts nicht,
+ * 500 verweist deshalb auf Regular.
+ */
 @font-face {
     font-family: 'Lato';
     font-style: normal;
-    font-weight: 400;
-    src: url('../libs/fonts/Lato/Lato-Regular.ttf') format('truetype');
-  }
-  @font-face {
+    font-weight: 400 500;
+    font-display: swap;
+    src: url('../libs/fonts/Lato/Lato-Regular.woff2') format('woff2'),
+         url('../libs/fonts/Lato/Lato-Regular.ttf') format('truetype');
+}
+@font-face {
     font-family: 'Lato';
-    font-style: normal;
-    font-weight: 500;
-    src: url('../libs/fonts/Lato/Lato-Regular.ttf') format('truetype');
-  }
-  @font-face {
+    font-style: italic;
+    font-weight: 400 500;
+    font-display: swap;
+    src: url('../libs/fonts/Lato/Lato-Italic.woff2') format('woff2'),
+         url('../libs/fonts/Lato/Lato-Italic.ttf') format('truetype');
+}
+@font-face {
     font-family: 'Lato';
     font-style: normal;
     font-weight: 700;
-    src: url('../libs/fonts/Lato/Lato-Bold.ttf') format('truetype');
-  }
-  @font-face {
+    font-display: swap;
+    src: url('../libs/fonts/Lato/Lato-Bold.woff2') format('woff2'),
+         url('../libs/fonts/Lato/Lato-Bold.ttf') format('truetype');
+}
+@font-face {
+    font-family: 'Lato';
+    font-style: italic;
+    font-weight: 700;
+    font-display: swap;
+    src: url('../libs/fonts/Lato/Lato-BoldItalic.woff2') format('woff2'),
+         url('../libs/fonts/Lato/Lato-BoldItalic.ttf') format('truetype');
+}
+@font-face {
     font-family: 'Lato';
     font-style: normal;
     font-weight: 900;
-    src: url('../libs/fonts/Lato/Lato-Black.ttf') format('truetype');
-  }
+    font-display: swap;
+    src: url('../libs/fonts/Lato/Lato-Black.woff2') format('woff2'),
+         url('../libs/fonts/Lato/Lato-Black.ttf') format('truetype');
+}
+@font-face {
+    font-family: 'Lato';
+    font-style: italic;
+    font-weight: 900;
+    font-display: swap;
+    src: url('../libs/fonts/Lato/Lato-BlackItalic.woff2') format('woff2'),
+         url('../libs/fonts/Lato/Lato-BlackItalic.ttf') format('truetype');
+}
